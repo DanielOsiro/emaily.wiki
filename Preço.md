@@ -1,4 +1,4 @@
-* [Preço](Preço)
+* <span style="background-color: #FFFF00">[Preço](Preço)</span>
     * [Feature](Preço-feature)
     * [Objetivo](Preço-objetivo)
 * Sobre 
