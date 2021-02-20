@@ -1,4 +1,4 @@
-* [Arbitrary Link Text](Preço)
+* [Preço](Preço)
     * Features
     * Objetivos
 * Sobre 
