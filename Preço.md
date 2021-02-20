@@ -20,4 +20,10 @@ Pellentesque facilisis quam eget tortor tempor tempus. Pellentesque auctor elit 
 
 Etiam fermentum justo eu tempor mollis. Vivamus mollis tincidunt libero, in volutpat dolor. Donec sagittis quam vel risus aliquet dapibus. Nullam pellentesque nibh nunc, nec blandit dui lacinia quis. Donec a massa sit amet ligula viverra volutpat eleifend sed tortor. Integer rhoncus risus mauris, non dignissim mauris congue non. Aenean gravida, nunc eget tempus ultrices, lorem mi convallis ex, ut eleifend eros dui vel odio.
 
-Donec lectus nunc, condimentum in commodo vitae, pulvinar sed quam. Maecenas pellentesque accumsan accumsan. Duis congue arcu eget lacus volutpat porta. Nunc vitae lectus augue. Mauris at semper elit. Praesent tristique ut ex et ullamcorper. Nam massa turpis, laoreet a interdum quis, maximus tincidunt lorem. 
+Donec lectus nunc, condimentum in commodo vitae, pulvinar sed quam. Maecenas pellentesque accumsan accumsan. Duis congue arcu eget lacus volutpat porta. Nunc vitae lectus augue. Mauris at semper elit. Praesent tristique ut ex et ullamcorper. Nam massa turpis, laoreet a interdum quis, maximus tincidunt lorem.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
