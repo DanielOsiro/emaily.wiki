@@ -1,5 +1,3 @@
-# TODO
-
 - Update stripe checkout.
 
   You’re using the legacy version of Stripe Checkout.
