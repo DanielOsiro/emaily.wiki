@@ -16,7 +16,7 @@
 
 - Implement CI (circleCI, Jenkins)
 
-- Implement routes auto require
+- ~~Implement routes auto require~~
 
 - Check out mocha for unit testing node side
 
