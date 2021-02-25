@@ -21,3 +21,5 @@
 - Check out mocha for unit testing node side
 
 - Enable users to delete surveys
+
+- Create new email to use as sender
