@@ -25,3 +25,5 @@
 - Create new email to use as sender
 
 - Export renderPagination() and pageNum() from components/surveys/SurveyList.js to generic function so it can be reused
+
+- ~~Implement surveys pagination
